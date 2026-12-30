@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="ca"><head><meta charset="utf-8">
+<title>Bingo musical</title>
+<meta name="description" content="Bingo musical per jugar en grup des del mòbil, amb qualsevol llista de Spotify, YouTube Music o Apple Music. Sense comptes ni instal·lacions.">
+<meta property="og:type" content="website"><meta property="og:title" content="Bingo musical"><meta property="og:description" content="Enganxa una llista de cançons, convida la colla i jugueu des del mòbil.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#8c1022"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Bingo"><meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:image/png;base64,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"><link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Lilita+One&display=swap">
+<style>
+:root{color-scheme:light}
+:root,.t0{--red:#8c1022;--deep:#6b0a18;--ink:#2a0d12;--paper:#fffdf5;--gold:#ffc93c;--soft:#ffdfe0;--line:#ffe9a8;--gap:#c9384c}
+.t1{--red:#0c4a7c;--deep:#08345a;--ink:#06233d;--paper:#f4fbff;--gold:#ff9f80;--soft:#cfe8fb;--line:#ffd9cb;--gap:#4fa3d8}
+.t2{--red:#17573a;--deep:#0d3d27;--ink:#0b2a1b;--paper:#fbfff2;--gold:#b9e04a;--soft:#d3efdc;--line:#e6f5b8;--gap:#3f9a68}
+.t3{--red:#5b2374;--deep:#411655;--ink:#2a0b38;--paper:#fff7fd;--gold:#ff9ed0;--soft:#efd6fa;--line:#ffd8ec;--gap:#a45cc4}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--red);color:#fff;font:500 18px/1.35 "Barlow Condensed","Arial Narrow",sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+main{max-width:1060px;margin:auto;padding:14px 12px 40px}
+h1,h2,.big{font-family:"Lilita One",Impact,sans-serif;font-weight:400;line-height:1.05;margin:0}
+button,input{font:inherit;min-height:46px;border-radius:12px;border:0}
+button{cursor:pointer;background:var(--deep);color:#fff;padding:8px 16px;font-weight:600;touch-action:manipulation}
+button.go{background:var(--gold);color:var(--ink);font-weight:700}button:disabled{opacity:.35}
+input{width:100%;padding:8px 14px;background:#fff;color:var(--ink);font-size:20px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+[hidden]{display:none!important}
+dialog{border:0;border-radius:20px;padding:18px;width:min(94vw,480px);background:var(--red);color:#fff;box-shadow:0 0 0 3px var(--gold)}
+dialog::backdrop{background:#2a0308cc}
+dialog h2{font-size:28px;margin-bottom:10px}dialog p{margin:8px 0}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.row>*{flex:1 1 130px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body><main>
+<style>
+#join{max-width:480px;margin:6vh auto 0;text-align:center}
+.balls{display:flex;justify-content:center;gap:4px;margin-bottom:26px}
+.balls b{flex:0 1 82px;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;font:400 clamp(26px,8vw,38px)/1 "Lilita One",Impact,sans-serif;color:var(--ink);background:radial-gradient(circle,#fff 0 47%,transparent 48%),var(--c);box-shadow:inset -6px -8px 0 #0003,0 6px 0 var(--deep)}
+.balls b:nth-child(even){transform:translateY(14px)}
+#join h1{font-size:clamp(38px,11vw,52px);margin-top:40px}#join p{font-size:20px;margin:12px 0 22px}
+#join form{display:grid;gap:10px;text-align:left}
+#home{max-width:480px;margin:3vh auto 0}#home h1{font-size:clamp(38px,11vw,52px);margin-top:40px;text-align:center}#home>p{font-size:20px;margin:12px 0 22px;text-align:center}#home #herr{color:var(--gold);margin:10px 0;min-height:27px;font-weight:600}
+#hform,#hreview,#home details[open]{display:grid;gap:10px}#home .go{width:100%}
+#home summary{cursor:pointer;min-height:44px;display:flex;align-items:center;justify-content:center;text-decoration:underline;text-underline-offset:4px}
+textarea{width:100%;font:inherit;border:0;border-radius:12px;padding:10px 14px;background:#fff;color:var(--ink)}
+#hreview{margin-top:18px}#hreview p{margin:0;font-size:19px}#hnote:empty{display:none}#hsongs{display:grid;gap:4px}#hsongs .song{background:var(--deep);border-radius:12px}#hsongs span{flex:1}#hsongs button{flex:none;width:46px;padding:0;font-size:26px;line-height:1}
+#hpast{margin-top:28px}#hpast h2{font-size:25px;margin-bottom:8px}#hgames{display:grid;gap:6px}#hgames .p{background:var(--deep);color:#fff;border-radius:12px;text-decoration:none}
+</style>
+<section id="home" hidden>
+<div class="balls" aria-hidden="true"><b style="--c:#ffc93c">B</b><b style="--c:#57b8e8">I</b><b style="--c:#ff8b7a">N</b><b style="--c:#7ed3a4">G</b><b style="--c:#ffc93c">O</b></div>
+<h1>Bingo musical</h1>
+<p>Enganxa una llista de cançons, crea la partida i envia l'enllaç a qui vulguis.</p>
+<form id="hform"><label for="hlink">Enllaç de la llista</label><input id="hlink" type="text" inputmode="url" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="Spotify, YouTube Music o Apple Music" required><button class="go" id="hload">Carrega la llista</button></form>
+<p id="herr" role="alert"></p>
+<details><summary>O escriu les cançons a mà</summary><label for="htext">Una per línia: Títol - Artista</label><textarea id="htext" rows="7"></textarea><button type="button" id="htextgo">Fes servir aquestes</button></details>
+<div id="hreview" hidden><label for="htitle">Nom de la partida</label><input id="htitle" maxlength="40" autocomplete="off"><p id="hcount" role="status"></p><p id="hnote"></p><button class="go" id="hcreate">Crea la partida</button><div id="hsongs"></div></div>
+<div id="hpast" hidden><h2>Les teves partides</h2><div id="hgames"></div></div>
+</section>
+<section id="join" hidden>
+<div class="balls" aria-hidden="true"><b style="--c:#ffc93c">B</b><b style="--c:#57b8e8">I</b><b style="--c:#ff8b7a">N</b><b style="--c:#7ed3a4">G</b><b style="--c:#ffc93c">O</b></div>
+<h1 id="jtitle">Bingo musical</h1>
+<p id="jwait" role="status">Buscant la partida… Si triga, demana a qui organitza que l'obri al seu mòbil.</p>
+<p id="jhelp">Quan sentis una cançó de la teva butlleta, marca-la.</p>
+<form id="jform"><label for="name">Com et dius?</label><input id="name" maxlength="18" autocomplete="off" placeholder="El teu nom o àlies" required><button class="go">Dona'm una butlleta</button></form>
+</section>
+<style>
+#game{display:grid;gap:18px}
+header{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+header h1{font-size:28px;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#net{display:flex;align-items:center;gap:7px;font-size:16px}#net::before{content:"";width:11px;height:11px;border-radius:50%;background:#ff8b7a}#net.on::before{background:#7ed3a4}
+.card{padding:6px;background:var(--paper);border-radius:10px;color:var(--ink);box-shadow:0 5px 0 var(--deep)}
+.top{display:flex;justify-content:space-between;align-items:baseline;padding:2px 6px 5px;color:var(--red)}
+.top b{font:400 26px/1 "Lilita One",Impact,sans-serif;text-transform:uppercase;letter-spacing:.14em}.top span{font-weight:700;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:2px;padding:2px;background:var(--red)}
+.cell,.gap{min-height:0;aspect-ratio:1/var(--h,1);border-radius:0}
+.gap{background:radial-gradient(circle,#fff 0 22%,transparent 24%) 0 0/12px 12px,var(--gap)}
+.cell{position:relative;isolation:isolate;overflow:hidden;padding:2px;background:var(--paper);color:var(--ink);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;line-height:1.03;font-size:clamp(15px,4.2vw,21px);font-weight:700;hyphens:manual}
+.cell span,.cell small{flex:none}.cell span{display:block;width:100%}.cell small{max-width:100%}
+.cell small{font-weight:500;font-size:13px;line-height:1.08;margin-top:5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:min(13px,1em)}
+.cell::before{content:"";position:absolute;z-index:-1;inset:12% 2%;border-radius:50%;background:var(--gold);transform:scale(0);transition:transform .16s ease-out}
+.cell.m::before{transform:scale(1)}
+.cell.l{background:var(--line)}
+.wait .cell::before{display:none}
+/* Mar: caselles arrodonides, onades */
+.t1.card{border-radius:24px}:is(.card,.look).t1 .grid{gap:4px;padding:4px;border-radius:18px}:is(.card,.look).t1 .cell,:is(.card,.look).t1 .gap{border-radius:14px}
+:is(.card,.look).t1 .gap{background:radial-gradient(circle at 50% 100%,transparent 0 5px,#fff9 5.5px 7px,transparent 7.5px) 0 0/16px 10px,var(--gap)}:is(.card,.look).t1 .cell::before{border-radius:14px;inset:7% 5%}
+/* Avet: cantonades tallades, ratlles */
+.t2.card{border-radius:0;clip-path:polygon(16px 0,calc(100% - 16px) 0,100% 16px,100% calc(100% - 16px),calc(100% - 16px) 100%,16px 100%,0 calc(100% - 16px),0 16px);padding:8px}:is(.card,.look).t2 .top{padding-inline:12px}:is(.card,.look).t2 .grid{gap:3px;padding:3px}
+:is(.card,.look).t2 .cell,:is(.card,.look).t2 .gap{clip-path:polygon(9px 0,calc(100% - 9px) 0,100% 9px,100% calc(100% - 9px),calc(100% - 9px) 100%,9px 100%,0 calc(100% - 9px),0 9px)}
+:is(.card,.look).t2 .gap{background:repeating-linear-gradient(45deg,#fff7 0 4px,transparent 4px 11px),var(--gap)}:is(.card,.look).t2 .cell::before{border-radius:0;inset:6% 3%;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+/* Festa: caselles en arc, rombes */
+.t3.card{border-radius:26px 26px 8px 8px}:is(.card,.look).t3 .top{padding-inline:14px}:is(.card,.look).t3 .grid{gap:4px;padding:4px;background:none}
+:is(.card,.look).t3 .cell,:is(.card,.look).t3 .gap{border-radius:22px 22px 4px 4px}:is(.card,.look).t3 .cell{box-shadow:inset 0 0 0 2px var(--red)}
+:is(.card,.look).t3 .gap{background:conic-gradient(from 45deg at 50% 50%,#fff8 0 25%,transparent 0 50%,#fff8 0 75%,transparent 0) 0 0/14px 14px,var(--gap)}:is(.card,.look).t3 .cell::before{border-radius:20px 20px 3px 3px;inset:3px}
+#say{font-size:21px;font-weight:600;margin:10px 2px 0;min-height:28px}
+#others h2{font-size:25px;margin-bottom:8px}
+#list{display:grid;gap:6px}
+.p{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:8px 12px;min-height:62px}
+.p.me{box-shadow:inset 0 0 0 2px var(--soft)}
+.mini{flex:none;width:64px;height:40px;display:grid;gap:2px;grid-template-columns:repeat(var(--n),1fr)}
+.mini i{background:#ffffff38;border-radius:2px}.mini i.m{background:var(--gold)}.mini i.g{background:none}
+.p div{flex:1}.p strong{display:block;font-size:20px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.p em{font-style:normal;font-weight:500;color:var(--soft);font-size:16px}
+.tag{flex:none;background:#fff;color:var(--ink);border-radius:8px;padding:3px 9px;font-weight:700}.tag.b{background:var(--gold)}
+#acts:not(:has(button:not([hidden]))){display:none}
+.step{display:flex;align-items:center;gap:8px;margin:8px 0}.step span{flex:1;font-size:20px}.step button{width:52px;font-size:26px;line-height:1;padding:0}.step output{width:34px;text-align:center;font-size:26px;font-weight:700}
+.chk{display:flex;align-items:center;gap:12px;margin:14px 0;font-size:19px;cursor:pointer}.chk input{flex:none;width:30px;min-height:30px;accent-color:var(--gold)}
+.sum{display:flex;align-items:center;gap:14px}.sum .mini{width:96px;height:72px}.sum .mini i{background:var(--soft)}.sum .mini i.g{background:var(--deep)}
+#looks{display:grid;grid-template-columns:1fr 1fr;gap:10px}.look{background:var(--red);color:#fff;padding:12px;box-shadow:inset 0 0 0 2px #fff5}.look[aria-pressed=true]{box-shadow:inset 0 0 0 4px #fff}.look .grid{display:grid;margin-bottom:8px;pointer-events:none}.look i{display:block}
+#btalk{min-height:44px;padding:6px 14px;position:relative}#unread{font-style:normal;position:absolute;top:-6px;right:-6px;min-width:24px;padding:0 6px;border-radius:12px;background:var(--gold);color:var(--ink);font-size:16px;line-height:24px}
+.p.off{opacity:.75}
+.cell.bad{background:#ffb3ad;box-shadow:inset 0 0 0 3px #d3182b!important}.cell.bad::before{display:none}
+#dsongs{width:min(96vw,560px);height:94%;max-height:none;padding:14px}#dsongs[open]{display:flex;flex-direction:column;gap:8px}#dsongs header{margin:0}#dsongs h2{flex:1;margin:0}#dsongs p{margin:0}#dsongs input{flex:none}
+#slist{flex:1;overflow-y:auto;overscroll-behavior:contain;display:flex;flex-direction:column;gap:4px;min-height:0}
+.song{display:flex;align-items:center;gap:12px;text-align:left;padding:7px 10px;flex:none}.song i{flex:none;width:34px;height:34px;border-radius:50%;border:2px solid var(--soft);display:grid;place-items:center;font-style:normal;font-size:16px}.song b,.song small{display:block;line-height:1.15}.song b{font-size:19px}.song small{font-size:15px;font-weight:500;color:var(--soft)}
+.song[aria-pressed=true]{background:var(--gold);color:var(--ink)}.song[aria-pressed=true] i{background:var(--ink);color:#fff;border-color:var(--ink)}.song[aria-pressed=true] small{color:inherit}
+#dchat{width:100%;max-width:560px;height:100%;max-height:none;top:0;margin:0 auto;border-radius:0;box-shadow:none;padding:12px}#dchat[open]{display:flex;flex-direction:column;gap:10px}#dchat h2{flex:1;margin:0}#dchat header{margin:0}
+#msgs{flex:1;overflow-y:auto;overscroll-behavior:contain;display:flex;flex-direction:column;gap:6px;min-height:0}
+.msg{align-self:flex-start;max-width:82%;padding:7px 12px;border-radius:4px 14px 14px;background:var(--paper);color:var(--ink);box-shadow:inset 5px 0 0 var(--red),0 0 0 1px #fff3;padding-left:16px;overflow-wrap:anywhere;flex:none}.msg:first-child{margin-top:auto}.msg b{display:block;color:var(--red);font-size:16px}.msg.my{align-self:flex-end;background:var(--gold);box-shadow:none;border-radius:14px 4px 14px 14px;padding-left:12px}
+.chk.sub{margin-left:42px}
+.med{width:min(64vw,320px);max-height:60vh;border-radius:10px;overflow:hidden;background:#0002;display:grid;place-items:center;margin:4px 0;text-align:center}.med img,.med video{width:100%;height:100%;object-fit:contain;display:block}.med i{font-style:normal}
+#att{display:flex;align-items:center;gap:12px;background:var(--deep);border-radius:12px;padding:8px}#attbox{flex:none;width:84px;height:84px;border-radius:8px;overflow:hidden;background:#0004}#attbox>*{width:100%;height:100%;object-fit:cover;display:block}#att p{flex:1;margin:0}#att button{background:var(--red)}
+#battach{padding:0;width:48px;display:grid;place-items:center}
+#dpic{width:100%;height:100%;max-width:none;max-height:none;padding:0;border-radius:0;background:#000d;box-shadow:none}#dpic[open]{display:grid;place-items:center}#dpic img{max-width:100%;max-height:100dvh;object-fit:contain}
+#cform{display:flex;gap:8px;padding-bottom:env(safe-area-inset-bottom)}#cform input{flex:1}#cform button{flex:none}
+#hint{color:var(--soft);margin:8px 2px 0}
+#dview{padding:12px 8px;width:min(98vw,560px);max-width:98vw}#dview .cell{font-size:clamp(14.5px,3.9vw,20px)}
+@media(min-width:820px){#game{grid-template-columns:minmax(0,600px) minmax(0,1fr);align-items:start}}
+</style>
+<section id="game" hidden>
+<div><header><h1 id="me"></h1><button id="btalk" hidden>Xat<i id="unread" hidden></i></button><span id="net" role="status">Connectant…</span></header>
+<div id="card"></div><p id="say" aria-live="polite"></p><div class="row" id="acts"><button class="go" id="binv">Convida jugadors</button><button class="go" id="brev" hidden></button><button class="go" id="bgo">Comença el bingo</button><button class="go" id="bmix">Canvia de butlleta</button><button id="bnew">Partida nova</button><button id="bsongs" hidden>Cançons que han sonat</button><button id="bchat">Xat</button></div></div>
+<div id="others"><h2>Com van tots</h2><div id="list"></div><p id="hint"></p>
+<div class="row"><button id="blook">Canvia el disseny</button><button id="bname">Canvia el nom</button><button id="blink">Convida</button><button id="binst">Instal·la-la</button><button id="badm">Organitza des d'un altre mòbil</button><button id="bhome">Altres partides</button></div></div>
+</section></main>
+<style>
+#toast{position:fixed;left:12px;right:12px;top:12px;margin:auto;max-width:480px;background:#fff;color:var(--ink);border-radius:14px;padding:12px 16px;font-size:22px;font-weight:700;text-align:center;transform:translateY(-160%);transition:transform .25s;pointer-events:none;z-index:9}
+#toast.on{transform:none}#toast.b{background:var(--gold);font:400 32px "Lilita One",Impact,sans-serif}
+.conf{position:fixed;top:-20px;width:11px;height:17px;z-index:8;pointer-events:none;animation:fall 3s linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(700deg)}}
+</style>
+<div id="toast" role="status"></div>
+<dialog id="dview"><h2 id="vname"></h2><div id="vcard"></div><p id="vsay"></p><div class="row" id="vrev"><button id="vno">Rebutja</button><button class="go" id="vok">Accepta el bingo</button></div><div class="row"><button id="vsongs" hidden>Cançons que han sonat</button></div><div class="row" id="vmod"><button id="vban">Bloqueja</button><button id="vdel">Treu de la llista</button></div><div class="row"><button data-x>Tanca</button></div></dialog>
+<dialog id="dnew"><h2>Configura la partida</h2><div class="step"><span>Files</span><button type="button" data-k="rows" data-d="-1" aria-label="Menys files">−</button><output id="vrows"></output><button type="button" data-k="rows" data-d="1" aria-label="Més files">+</button></div><div class="step"><span>Columnes</span><button type="button" data-k="cols" data-d="-1" aria-label="Menys columnes">−</button><output id="vcols"></output><button type="button" data-k="cols" data-d="1" aria-label="Més columnes">+</button></div><div class="step"><span>Buits per fila</span><button type="button" data-k="gaps" data-d="-1" aria-label="Menys buits per fila">−</button><output id="vgaps"></output><button type="button" data-k="gaps" data-d="1" aria-label="Més buits per fila">+</button></div><label class="chk"><input type="checkbox" id="cmix"><span>Els jugadors poden canviar de butlleta abans de començar</span></label><label class="chk"><input type="checkbox" id="cstop"><span>La partida s'acaba amb el primer bingo acceptat</span></label><label class="chk"><input type="checkbox" id="clist"><span>Aniré marcant les cançons que sonen</span></label><label class="chk sub" id="lauto"><input type="checkbox" id="cauto"><span>Si totes són a la llista, accepta el bingo sense revisió</span></label>
+<div class="sum"><div id="cfgpic" class="mini"></div><p id="cfgsum"></p></div><p>Tothom rep una butlleta nova. El joc no comença fins que toquis «Comença el bingo».</p><p id="cfgwarn"><b>S'esborraran les marques de la partida actual.</b></p><div class="row"><button data-x>Cancel·la</button><button class="go" id="dgo">Reparteix butlletes</button></div></dialog>
+<dialog id="dchat"><header><h2>Xat</h2><button data-x>Tanca</button></header><div id="msgs" aria-live="polite"></div><div id="att" hidden><div id="attbox"></div><p id="attinfo" role="status"></p><button type="button" id="attx">Treu</button></div><form id="cform"><input type="file" id="cfile" accept="image/*,video/*" hidden><button type="button" id="battach" aria-label="Adjunta una foto, un vídeo o un GIF"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.5l-8.2 8.2a5.2 5.2 0 0 1-7.4-7.4l8.6-8.6a3.5 3.5 0 0 1 5 5l-8.6 8.5a1.7 1.7 0 0 1-2.4-2.4l7.8-7.8"/></svg></button><input id="ctext" maxlength="200" autocomplete="off" enterkeyhint="send" placeholder="Escriu un missatge" aria-label="Missatge"><button class="go" id="csend">Envia</button></form></dialog>
+<dialog id="dpic" aria-label="Imatge ampliada"><img id="bigpic" alt="Imatge del xat ampliada"></dialog>
+<dialog id="dsongs"><header><h2>Han sonat</h2><button data-x>Tanca</button></header><p id="scount" role="status"></p><input id="sfind" type="search" autocomplete="off" placeholder="Busca títol o artista" aria-label="Busca una cançó"><div id="slist"></div></dialog>
+<dialog id="dlook"><h2>Tria el teu disseny</h2><div id="looks"></div><div class="row"><button data-x>Tanca</button></div></dialog>
+<dialog id="dname"><form id="nform"><h2><label for="name2">Nom nou</label></h2><input id="name2" maxlength="18" autocomplete="off" required><div class="row"><button type="button" data-x>Cancel·la</button><button class="go">Desa</button></div></form></dialog>
+<dialog id="dadm"><h2>Enllaç d'organitzador</h2><p>Obre'l en un altre mòbil teu per controlar-hi la partida. Qui el tingui podrà començar partides, acceptar bingos i bloquejar jugadors: no l'enviïs al grup.</p><p>La llista de cançons que han sonat no hi passa: es queda en aquest mòbil.</p><div class="row"><button data-x>Tanca</button><button class="go" id="acopy">Copia l'enllaç</button></div></dialog>
+<dialog id="dinst"><h2>Tenir-la com una app</h2><p><b>iPhone:</b> obre l'enllaç amb Safari, toca Compartir i després «Afegeix a la pantalla d'inici».</p><p><b>Android:</b> obre'l amb Chrome, toca el menú ⋮ i després «Afegeix a la pantalla d'inici».</p><p>Fes-ho abans de començar: l'app instal·lada pot donar-te una butlleta diferent de la que tenies al navegador.</p><div class="row"><button class="go" data-x>Entesos</button></div></dialog>
+<script src="playlist.js"></script><script src="room.js"></script><script src="home.js"></script>
+<script>
+(async()=>{
+const LINK=Room.parse(location.hash);if(!LINK)return;
+const R=await Room.open(LINK.link),ROOM=R.id;
+// Cançons: [títol, artista]
+let SONGS=[],AZ=[];
+// Missatges xifrats, enviats per tres servidors públics alhora
+const BROKERS=self.BINGO_BROKERS||["wss://broker.emqx.io:8084/mqtt","wss://broker.hivemq.com:8884/mqtt","wss://test.mosquitto.org:8081/mqtt"];
+const LIB=self.BINGO_LIB||"https://cdn.jsdelivr.net/npm/mqtt@5.10.1/dist/mqtt.min.js";
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt()+";");
+const store={get(k){try{return JSON.parse(localStorage.getItem(ROOM+k))}catch{return null}},set(k,v){try{localStorage.setItem(ROOM+k,JSON.stringify(v))}catch{}}};
+const THEMES=["Clàssic","Mar","Avet","Festa"];
+// Partida: q ordre, n número, rows files, cols columnes, gaps buits per fila, mix es pot canviar la butlleta, on ha començat,
+// stop s'acaba amb el primer bingo, chat xat obert, ban bloquejats, wins bingos acceptats [id,nom], rej bingos rebutjats {id:moment}, title nom, songs cançons
+let round=store.get("round")||{q:0,n:1,rows:3,cols:5,gaps:1,mix:false,on:false,stop:true,chat:false,ban:[],wins:[],rej:{},title:"Bingo musical",songs:[]};
+if(LINK.admin){store.set("admin",LINK.admin);history.replaceState(null,"","#"+LINK.link)} // l'enllaç d'organitzador no es queda a la barra d'adreces
+let admin=store.get("admin");
+const setSongs=()=>{SONGS=round.songs;AZ=SONGS.map((_,i)=>i).sort((a,b)=>name(a).localeCompare(name(b),"ca"));document.title=round.title};
+let me=store.get("me");
+const players=new Map(),clients=[];
+let clock=0;const now=()=>clock=Math.max(Date.now(),clock+1);
+
+const total=()=>round.rows*(round.cols-round.gaps);
+const cardOf=(p,r)=>{let h=2166136261;for(const c of p.id+":"+r.n+":"+(p.v||0))h=Math.imul(h^c.charCodeAt(),16777619);
+  const rnd=()=>{h=h+0x6D2B79F5|0;let t=Math.imul(h^h>>>15,1|h);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+  const mix=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(rnd()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+  const songs=mix(SONGS.map((_,i)=>i)),out=[];
+  for(let f=0;f<r.rows;f++){const g=new Set(mix([...Array(r.cols).keys()]).slice(0,r.gaps));for(let c=0;c<r.cols;c++)out.push(g.has(c)?null:songs.pop())}
+  return out};
+const shape=p=>cardOf(p,round).map(s=>s===null?0:1).join("");
+const rivals=()=>[...players.values()].filter(p=>p.n===round.n&&!banned(p.id));
+const banned=id=>round.ban.includes(id),place=id=>round.wins.findIndex(w=>w[0]===id);
+const ended=()=>round.stop&&round.wins.length>0;
+// Estat del bingo d'un jugador: win acceptat, wait per revisar, no rebutjat
+const claim=p=>place(p.id)>=0?"win":!round.on||banned(p.id)||p.n!==round.n||!p.bt||!status(p).bingo?"":round.rej[p.id]===p.bt?"no":"wait";
+const everyone=()=>me?[me,...players.values()]:[];
+const pending=()=>everyone().filter(p=>claim(p)==="wait").sort((a,b)=>a.bt-b.bt);
+const ORD=["1r","2n","3r","4t"],ord=i=>ORD[i]||(i+1)+"è";
+const winners=()=>round.wins.map(w=>w[1]).join(", ").replace(/, ([^,]*)$/," i $1");
+// Busca una butlleta amb els buits en llocs diferents dels altres (si hi ha prou combinacions)
+function settle(others){if(!round.gaps)return false;const used=new Set(others.map(shape)),v=me.v;if(!used.has(shape(me)))return false;
+  for(let k=0;k<300;k++){me.v++;if(!used.has(shape(me)))return true}me.v=v;return false}
+const linesOf=c=>Array.from({length:round.rows},(_,f)=>Array.from({length:round.cols},(_,k)=>f*round.cols+k).filter(i=>c[i]!==null)); // només horitzontals
+const status=p=>{const c=cardOf(p,round),m=new Set(p.marks.filter(i=>i<c.length&&c[i]!==null)),L=linesOf(c),miss=Math.min(...L.map(l=>l.filter(i=>!m.has(i)).length)),T=total();
+  return{c,m,miss,line:miss===0,bingo:m.size===T,left:T-m.size,hot:new Set(L.filter(l=>l.every(i=>m.has(i))).flat())}};
+const cardHTML=(p,live)=>{const st=status(p);return`<div class="card t${p.th||0}" style="--n:${round.cols};--h:${[0,0,.5,.85,1.2,1.62,1.75][round.cols]}"><div class="top"><b>Bingo</b><span>Núm. ${String(parseInt(p.id.slice(6,12),16)%9000+1000)}</span></div><div class="grid">`+st.c.map((s,i)=>{if(s===null)return'<div class="gap" aria-hidden="true"></div>';const c=`class="cell${st.m.has(i)?" m":""}${st.hot.has(i)?" l":""}"`,t=`<span>${esc(SONGS[s][0])}</span><small>${esc(SONGS[s][1])}</small>`;return live?`<button ${c} data-i="${i}" aria-pressed="${st.m.has(i)}">${t}</button>`:`<div ${c}>${t}</div>`}).join("")+"</div></div>"};
+const say=st=>!round.on?"Encara no ha començat.":st.bingo?"Butlleta plena!":st.line?`Línia feta. Per al bingo ${st.left===1?"en falta 1":"en falten "+st.left}`:`Per fer línia ${st.miss===1?"només en falta 1":"en falten "+st.miss}`;
+const save=()=>{store.set("me",me);store.set("round",round)};
+
+let tt;const toast=(t,big)=>{const e=$("toast");(document.querySelector("dialog[open]")||document.body).append(e);e.textContent=t;e.className="on"+(big?" b":"");clearTimeout(tt);tt=setTimeout(()=>e.className=big?"b":"",big?6000:3500)};
+const party=()=>{const C=["#ffc93c","#57b8e8","#ff8b7a","#7ed3a4","#fff"];for(let i=0;i<50;i++){const d=document.createElement("div");d.className="conf";d.style.cssText=`left:${Math.random()*100}%;background:${C[i%5]};animation-delay:${Math.random()*1.5}s`;document.body.append(d);setTimeout(()=>d.remove(),5000)}};
+
+// Encongeix la lletra de les caselles on una paraula o el text no hi cap
+const fit=box=>box.querySelectorAll(".cell").forEach(c=>{if(!c.clientWidth)return;let f=Math.min(26,Math.max(15,Math.round(c.clientWidth*.19)));c.style.fontSize=f+"px";const [t,a]=c.children;
+  const over=()=>t.scrollWidth>c.clientWidth-3||t.offsetHeight+a.offsetHeight+5>c.clientHeight-2||a.scrollWidth>a.clientWidth+1;
+  while(f>8&&over())c.style.fontSize=(f-=.5)+"px"});
+const fitAll=()=>{fit($("card"));fit($("vcard"))};
+document.fonts?.ready.then(fitAll);document.fonts?.addEventListener?.("loadingdone",fitAll);addEventListener("resize",fitAll);
+let viewing=null;
+function drawMe(){$("join").hidden=!!me;$("game").hidden=!me;if(!me){const ok=round.q>0;$("jtitle").textContent=round.title;$("jwait").hidden=ok;$("jhelp").hidden=$("jform").hidden=!ok;return}
+  document.body.className="t"+me.th;document.querySelector("meta[name=theme-color]").content=getComputedStyle(document.body).backgroundColor;$("me").textContent=me.name;const kk=[me.id,round.n,me.v,me.th].join();const st=status(me),box=$("card").firstElementChild;
+  if(box&&box.dataset.r===kk)[...box.querySelectorAll("[data-i]")].forEach(c=>{const i=+c.dataset.i;c.classList.toggle("m",st.m.has(i));c.classList.toggle("l",st.hot.has(i));c.setAttribute("aria-pressed",st.m.has(i))});
+  else{$("card").innerHTML=cardHTML(me,true);$("card").firstElementChild.dataset.r=kk;fit($("card"))}
+  $("card").classList.toggle("wait",!round.on);
+  const out=banned(me.id),cl=claim(me),end=ended();$("card").hidden=$("acts").hidden=out;
+  $("say").textContent=out?"L'organitzador t'ha bloquejat.":cl==="win"?`Bingo acceptat! Has quedat ${ord(place(me.id))}.`:end?`Partida acabada. ${round.wins.length>1?"Han":"Ha"} guanyat ${winners()}.`:cl==="wait"?"Bingo! L'organitzador l'està revisant.":cl==="no"?"L'organitzador no ha acceptat el bingo. Repassa les marques.":round.on?say(st):admin?"Quan hi sigueu tots, comença el bingo.":round.mix?"Pots canviar de butlleta fins que comenci.":"Esperant que l'organitzador comenci…";
+  $("bmix").hidden=round.on||!round.mix;$("bgo").hidden=!admin||round.on;$("bnew").hidden=!admin;$("bnew").textContent=round.on?"Partida nova":"Configura la partida";$("badm").hidden=!admin;$("binv").hidden=!admin||round.on;
+  const q=admin?pending():[];$("brev").hidden=!q.length;if(q.length)$("brev").textContent=`Revisa el bingo de ${q[0].name}`;
+  $("bchat").hidden=!admin;$("bsongs").hidden=!admin||!round.on||!opts.list;$("bchat").textContent=round.chat?"Tanca el xat":"Obre el xat a tothom";
+  $("btalk").hidden=!round.chat||out;if((!round.chat||out)&&$("dchat").open)$("dchat").close();drawChat()}
+function drawList(){if(!me)return;
+  const all=[...(banned(me.id)?[]:[me]),...rivals()].map(p=>({p,st:status(p),cl:claim(p)}));
+  const off=admin?[...players.values()].filter(p=>banned(p.id)):[];
+  const first=k=>all.filter(a=>a.p[k]).sort((a,b)=>a.p[k]-b.p[k])[0]?.p.id,fl=first("lt");
+  const rk=a=>a.cl==="win"?place(a.p.id):a.cl==="wait"?1e3:1e4;all.sort((a,b)=>rk(a)-rk(b)||b.st.m.size-a.st.m.size||a.p.name.localeCompare(b.p.name));
+  $("list").innerHTML=all.map(({p,st,cl})=>`<button class="p${p===me?" me":""}" data-id="${esc(p.id)}"><span class="mini t${p.th||0}" style="--n:${round.cols}">${st.c.map((s,i)=>`<i${s===null?' class="g"':st.m.has(i)?' class="m"':""}></i>`).join("")}</span><div><strong>${esc(p.name)}${p===me?" (tu)":""}</strong><em>${st.m.size} de ${total()}${p.id===fl&&st.bingo?", primera línia":""}</em></div>${cl==="win"?`<span class="tag b">${ord(place(p.id))} bingo</span>`:cl==="wait"?`<span class="tag b">Per revisar</span>`:cl==="no"?`<span class="tag">Rebutjat</span>`:st.line?`<span class="tag">${p.id===fl?"Primera línia":"Línia"}</span>`:""}</button>`).join("")+off.map(p=>`<button class="p off" data-id="${esc(p.id)}"><div><strong>${esc(p.name)}</strong><em>Toca per desbloquejar</em></div><span class="tag">Bloquejat</span></button>`).join("");
+  $("hint").textContent=all.length>1?"Toca un jugador per veure la seva butlleta.":"Quan entri algú més, el veuràs aquí.";
+  if(viewing){const p=viewing===me.id?me:players.get(viewing);if(p&&(p===me||p.n===round.n&&!banned(p.id)||admin&&banned(p.id))){$("vname").textContent=p.name;$("vcard").innerHTML=cardHTML(p);fit($("vcard"));const cl=claim(p),w=admin&&cl==="wait";$("vsay").textContent=banned(p.id)?"Jugador bloquejat.":w?opts.list?checkText(p)+(opts.auto&&heard().length&&wrong(p).length?" Si te n'havies descuidat, afegeix-ho a la llista i s'acceptarà sol.":""):"Comprova que hagin sonat totes les cançons.":cl==="win"?`Bingo acceptat (${ord(place(p.id))}).`:cl==="wait"?"Bingo pendent de revisió.":cl==="no"?"Bingo rebutjat.":say(status(p));
+    const bad=admin&&round.on&&heard().length&&!banned(p.id)?wrong(p):[];if(bad.length&&!w)$("vsay").textContent+=" "+checkText(p);
+    const at=[...$("vcard").querySelectorAll(".grid>*")];bad.forEach(i=>at[i].classList.add("bad"));
+    $("vok").className=bad.length?"":"go";$("vno").className=bad.length?"go":"";$("vsongs").hidden=!w||!opts.list;$("vrev").hidden=!w;$("vmod").hidden=p===me||!admin;$("vban").textContent=banned(p.id)?"Desbloqueja":"Bloqueja"}else $("dview").close()}}
+const draw=()=>{drawMe();drawList()};
+// --- cançons que han sonat: només es guarden al mòbil de l'organitzador, no s'envien mai ---
+let played=store.get("played")||{n:0,s:[]};
+// Preferències de l'organitzador, també només al seu mòbil: list porta la llista, auto la llista accepta sola els bingos
+let opts=store.get("opts")||{list:true,auto:false};
+const heard=()=>opts.list&&played.n===round.n?played.s:[];
+function autoJudge(){if(!admin||!opts.list||!opts.auto||!round.on||!heard().length)return false;
+  const good=()=>pending().filter(p=>!wrong(p).length);if(!good().length)return false;
+  publish(()=>{const g=good();return g.length?{wins:[...round.wins,...g.map(p=>[p.id,p.name])]}:null}).then(()=>{if(viewing&&place(viewing)>=0)$("dview").close();setTimeout(review,300)});return true}
+const wrong=p=>{const h=new Set(heard()),st=status(p);return[...st.m].filter(i=>!h.has(st.c[i]))};
+const name=i=>SONGS[i][0].replace(/\u00ad/g,"");
+const plain=t=>t.normalize("NFD").replace(/[\u0300-\u036f\u00ad]/g,"").toLowerCase();
+setSongs();
+function drawSongs(){const h=heard(),q=plain($("sfind").value.trim());
+  $("scount").textContent=h.length?`${h.length} de ${SONGS.length}. Última: ${name(h[h.length-1])}`:"Encara no n'has marcat cap.";
+  $("slist").innerHTML=AZ.filter(i=>!q||plain(SONGS[i].join(" ")).includes(q)).map(i=>{const k=h.indexOf(i);return`<button class="song" data-s="${i}" aria-pressed="${k>=0}"><i>${k>=0?k+1:""}</i><span><b>${esc(SONGS[i][0])}</b><small>${esc(SONGS[i][1])}</small></span></button>`}).join("")||"<p>Cap cançó amb aquest nom.</p>"}
+const checkText=p=>{const h=heard(),w=wrong(p),st=status(p);if(!h.length)return"No has marcat cap cançó com a sonada, i no ho puc comprovar.";
+  return w.length?`${w.length===1?"Una marca no ha sonat":w.length+" marques no han sonat"}: ${w.map(i=>name(st.c[i])).join(", ")}.`:st.bingo?"Correcte: han sonat totes les cançons.":"Totes les marques han sonat."};
+// L'organitzador veu la revisió tan bon punt algú canta bingo
+const asked=new Set();function review(){if(autoJudge()||!admin||document.querySelector("dialog[open]"))return;const p=pending().find(p=>!asked.has(p.id+p.bt));if(p){asked.add(p.id+p.bt);show(p.id)}}
+const show=id=>{viewing=id;drawList();if(!$("dview").open)$("dview").showModal();fit($("vcard"))};
+
+// --- xat: cada jugador guarda els seus últims missatges, i tothom els ajunta ---
+const talks=new Map();let mine=store.get("chat")||[],seen=store.get("seen")||0,sent=0;
+const talk=()=>me?[...mine.map(m=>({...m,id:me.id,name:me.name,th:me.th})),...[...talks].filter(([id])=>!banned(id)).flatMap(([id,c])=>{const p=players.get(id);return c.msgs.map(m=>({...m,id,name:p?.name||c.name,th:p?.th||0}))})].sort((a,b)=>a.t-b.t).slice(-150):[];
+function drawChat(){const l=talk(),opened=$("dchat").open;
+  if(opened&&l.length){const t=l[l.length-1].t;if(t>seen){seen=t;store.set("seen",seen)}}
+  const n=l.filter(m=>m.t>seen&&m.id!==me.id).length;$("unread").textContent=n>99?"99+":n;$("unread").hidden=!n;
+  if(!opened)return;const b=$("msgs"),low=b.scrollHeight-b.scrollTop-b.clientHeight<120;
+  const items=l.map((m,i)=>({m,k:m.id+m.t,who:m.id!==me.id&&l[i-1]?.id!==m.id})),keys=new Set(items.map(x=>x.k));
+  [...b.children].forEach(e=>{if(!keys.has(e.dataset.k))e.remove()});let added=null;
+  items.forEach(({m,k,who},i)=>{const sig=[m.name,m.th,who].join(),cur=b.children[i];if(cur&&cur.dataset.k===k&&cur.dataset.g===sig)return;
+    if(cur&&cur.dataset.k===k)cur.remove();const e=document.createElement("div");e.className=`msg t${m.th}${m.id===me.id?" my":""}`;e.dataset.k=k;e.dataset.g=sig;
+    e.innerHTML=(who?`<b>${esc(m.name)}</b>`:"")+(m.x?`<span>${esc(m.x)}</span>`:"");
+    if(m.f){const d=document.createElement("div");d.className="med";d.dataset.f=m.f.i;d._f=m.f;d.style.aspectRatio=Math.max(.5,Math.min(3,m.f.w/m.f.h));d.innerHTML='<i class="pc">Carregant…</i>';e.insertBefore(d,m.x?e.lastChild:null);e.classList.add("hasm")}
+    b.insertBefore(e,b.children[i]||null);added=m});
+  if(!l.length)b.innerHTML="<p>Encara no hi ha missatges.</p>";
+  l.slice(-40).forEach(m=>{if(m.f)files.has(m.f.i)?fill(m.f.i):need(m.f)});
+  if(low||added?.id===me.id)b.scrollTop=b.scrollHeight}
+const sendChat=only=>me&&mine.length&&send("c/"+me.id,{id:me.id,name:me.name,msgs:mine},only);
+const sizeChat=()=>{const v=window.visualViewport,d=$("dchat");if(v&&d.open){d.style.height=v.height+"px";d.style.top=v.offsetTop+"px"}}; // deixa lloc al teclat del mòbil
+
+function setRound(r){const old=round,fresh=r.n!==old.n;round=r;setSongs();if(me&&fresh){Object.assign(me,{n:r.n,marks:[],lt:0,bt:0,v:0,c:Date.now(),t:now()})}save();draw();if(me)announce(old,fresh);return fresh}
+function announce(old,fresh){const out=banned(me.id);
+  if(out!==old.ban.includes(me.id))return toast(out?"L'organitzador t'ha bloquejat":"Tornes a ser a la partida");if(out)return;
+  if(fresh)return toast(round.on?"Comença el bingo!":"Partida nova! Tens una butlleta nova");
+  if(round.on&&!old.on)return toast("Comença el bingo!");
+  const w=round.wins.slice(old.wins.length);if(w.length){const my=w.some(x=>x[0]===me.id);toast(my?"Has guanyat!":`Bingo de ${w.map(x=>x[1]).join(" i ")}!`,1);if(my)party();return}
+  if(me.bt&&round.rej[me.id]===me.bt&&old.rej[me.id]!==me.bt)return toast("Bingo no acceptat. Repassa les marques");
+  if(round.chat!==old.chat)toast(round.chat?"El xat és obert":"El xat s'ha tancat")}
+// Mentre s'espera, si dues butlletes tenen els mateixos buits, canvia la que s'ha triat més tard
+let ts;const spread=()=>{clearTimeout(ts);ts=setTimeout(()=>{if(!me||round.on)return;const o=rivals();
+  if(o.some(p=>shape(p)===shape(me)&&(p.c<me.c||p.c===me.c&&p.id<me.id))&&settle(o)){me.t=now();save();draw();sendMe()}},600)};
+const int=(x,a,b)=>Number.isInteger(x)&&x>=a&&x<=b;
+const okSongs=l=>Array.isArray(l)&&l.length<=200&&l.every(s=>Array.isArray(s)&&s.length===2&&s.every(x=>typeof x==="string"&&x.length<=80));
+const readRound=async o=>{const x=await Room.verify(R,o);
+  return x&&int(x.q,1,1e9)&&int(x.n,1,1e9)&&int(x.rows,2,6)&&int(x.cols,2,6)&&int(x.gaps,0,x.cols-1)&&typeof x.title==="string"&&okSongs(x.songs)&&x.rows*(x.cols-x.gaps)<=x.songs.length&&Array.isArray(x.ban)&&Array.isArray(x.wins)&&x.rej&&typeof x.rej==="object"?{...x,title:x.title.slice(0,40),raw:{b:o.b,s:o.s,p:o.p}}:null};
+// En cua, perquè dos tocs seguits no es trepitgin. change pot ser una funció que mira la partida del moment
+let line=Promise.resolve();const publish=ch=>line=line.then(()=>pub(typeof ch==="function"?ch():ch)).catch(()=>{});
+async function pub(change){if(!change||!admin)return;const {raw,...old}=round,x={...old,...change,q:round.q+1};let s;
+  try{s=await Room.sign(admin,x)}catch{return toast("No s'ha pogut signar la partida")}
+  setRound({...x,raw:s});send("round",round.raw);sendMe();spread()}
+
+// --- xarxa ---
+const key=R.key;
+const seal=async o=>{const iv=crypto.getRandomValues(new Uint8Array(12)),c=new Uint8Array(await crypto.subtle.encrypt({name:"AES-GCM",iv},key,o instanceof Uint8Array?o:new TextEncoder().encode(JSON.stringify(o)))),u=new Uint8Array(12+c.length);u.set(iv);u.set(c,12);return u};
+const unseal=async u=>new Uint8Array(await crypto.subtle.decrypt({name:"AES-GCM",iv:u.slice(0,12)},key,u.slice(12)));
+const open=async u=>JSON.parse(new TextDecoder().decode(await unseal(u)));
+const send=async(topic,o,only)=>{const u=o?await seal(o):"";for(const c of only?[only]:clients)if(c.connected)c.publish(ROOM+"/"+topic,u,{retain:true,qos:1})};
+const sendMe=only=>me&&send("p/"+me.id,me,only);
+// --- fotos, vídeos i GIF: el missatge només porta la fitxa; qui no té el fitxer el demana i algú que el té l'envia a trossos ---
+const CH=32768,MAXF=3e6,MIME=/^(image\/(jpeg|png|gif|webp)|video\/(mp4|webm|quicktime))$/;
+const okFile=f=>f&&typeof f.i==="string"&&/^[0-9a-f]{32}$/.test(f.i)&&MIME.test(f.m)&&int(f.s,1,MAXF)&&int(f.w,1,9999)&&int(f.h,1,9999)?{i:f.i,m:f.m,s:f.s,w:f.w,h:f.h}:null;
+const files=new Map(),urls=new Map(),parts=new Map(),serving=new Set(),rids=new Set(),asks=new Map();
+const idb=new Promise(ok=>{try{const q=indexedDB.open(ROOM,1);q.onupgradeneeded=()=>q.result.createObjectStore("f");q.onsuccess=()=>ok(q.result);q.onerror=()=>ok(null)}catch{ok(null)}});
+const dbDo=async(mode,fn)=>{const d=await idb;if(!d)return;return new Promise(ok=>{try{const q=fn(d.transaction("f",mode).objectStore("f"));q.onsuccess=()=>ok(q.result);q.onerror=()=>ok()}catch{ok()}})};
+const hash=async u=>Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256",u)),b=>b.toString(16).padStart(2,"0")).join("").slice(0,32);
+const getFile=async i=>{if(files.has(i))return files.get(i);const u=await dbDo("readonly",o=>o.get(i));if(u)files.set(i,u);return u};
+const keep=(i,u)=>{files.set(i,u);dbDo("readwrite",o=>o.put(u,i));fill(i)};
+async function serve(i,miss,c,mineFile){const k=i+BROKERS[clients.indexOf(c)];if(serving.has(k))return;const u=await getFile(i);if(!u)return;
+  if(!mineFile){const n=parts.heard?.get(i)||0;await new Promise(r=>setTimeout(r,900+Math.random()*1500));if((parts.heard?.get(i)||0)>n)return} // si ja l'envia un altre, res
+  if(serving.has(k))return;serving.add(k);const N=Math.ceil(u.length/CH);
+  try{for(const j of miss||Array.from({length:N},(_,x)=>x)){if(!int(j,0,N-1)||!c.connected)continue;const b=await seal(u.slice(j*CH,j*CH+CH));await new Promise(r=>{const t=setTimeout(r,8000);c.publish(`${ROOM}/f/${i}/${j}`,b,{qos:1},()=>{clearTimeout(t);r()})})}}finally{serving.delete(k)}}
+parts.heard=new Map();
+async function gotPart(i,j,buf){parts.heard.set(i,(parts.heard.get(i)||0)+1);const a=asks.get(i);if(!a||files.has(i))return;
+  let u;try{u=await unseal(new Uint8Array(buf))}catch{return}const N=Math.ceil(a.f.s/CH);if(!int(+j,0,N-1)||u.length>CH)return;
+  a.got.set(+j,u);a.last=Date.now();document.querySelectorAll(`[data-f="${i}"] .pc`).forEach(e=>e.textContent=Math.round(a.got.size/N*100)+"%");
+  if(a.got.size<N)return;const all=new Uint8Array(a.f.s);let o=0;for(let x=0;x<N;x++){const p=a.got.get(x);if(o+p.length>all.length){a.got.clear();return}all.set(p,o);o+=p.length}
+  if(await hash(all)!==i){a.got.clear();return}asks.delete(i);keep(i,all)}
+async function need(f){if(files.has(f.i)||asks.has(f.i))return;const a={f,got:new Map(),last:0,tries:0};asks.set(f.i,a);if(await getFile(f.i)){asks.delete(f.i);return fill(f.i)}
+  const go=()=>{if(asks.get(f.i)!==a)return;if(Date.now()-a.last>3500&&$("dchat").open){const N=Math.ceil(f.s/CH),miss=Array.from({length:N},(_,x)=>x).filter(x=>!a.got.has(x));
+      a.tries++;const o={r:Math.random().toString(36).slice(2),miss:miss.length===N?0:miss};seal(o).then(b=>clients.forEach(c=>c.connected&&c.publish(ROOM+"/q/"+f.i,b,{qos:1})))}
+    setTimeout(go,Math.min(4000+a.tries*1500,20000))};setTimeout(go,Math.random()*500)}
+const urlOf=f=>{if(!urls.has(f.i)&&files.has(f.i))urls.set(f.i,URL.createObjectURL(new Blob([files.get(f.i)],{type:f.m==="video/quicktime"?"video/mp4":f.m})));return urls.get(f.i)};
+function fill(i){document.querySelectorAll(`[data-f="${i}"]`).forEach(e=>{const m=e._f,u=urlOf(m);if(!u||e.dataset.ok)return;e.dataset.ok=1;const vid=m.m.startsWith("video"),x=document.createElement(vid?"video":"img");
+  if(vid){x.controls=true;x.playsInline=true;x.preload="metadata"}else{x.alt="Imatge del xat";x.onclick=()=>{$("bigpic").src=u;$("dpic").showModal()}}
+  x.onerror=()=>{e.textContent="Aquest mòbil no pot obrir el fitxer"};x.src=u;e.replaceChildren(x)})}
+async function onMsg(topic,buf,cl){const [,kind,id,part]=topic.split("/");
+  if(kind==="f")return gotPart(id,part,buf);
+  if(kind==="q"){let o;try{o=await open(new Uint8Array(buf))}catch{return}if(rids.has(o.r)||me&&banned(me.id))return;rids.add(o.r);return serve(id,Array.isArray(o.miss)?o.miss.slice(0,200):null,cl,mine.some(m=>m.f?.i===id))}
+  if(kind==="c"&&!buf.length){talks.delete(id);if(me)drawChat();return}
+  if(kind==="p"&&!buf.length){if(players.delete(id)&&me)draw();if(me&&id===me.id&&me.n)setTimeout(sendMe,500);return}
+  let o;try{o=await open(new Uint8Array(buf))}catch{return}
+  if(kind==="round"){let x=null;try{x=await readRound(o)}catch{}if(!x||x.q<=round.q)return;setRound(x);sendMe();spread();return}
+  if(kind==="c"){if(id===me?.id||o.id!==id||!Array.isArray(o.msgs))return;
+    const msgs=o.msgs.slice(-20).filter(m=>m&&typeof m.x==="string"&&Number.isFinite(m.t)).map(m=>({t:Math.min(m.t,Date.now()+5000),x:m.x.slice(0,200),f:okFile(m.f)||undefined})).filter(m=>m.x||m.f);
+    const prev=talks.get(id)?.msgs;if(prev?.length&&msgs.length&&msgs[msgs.length-1].t<prev[prev.length-1].t)return;
+    talks.set(id,{name:String(o.name).slice(0,18),msgs});if(me)drawChat();return}
+  if(kind!=="p"||id===me?.id||o.id!==id)return;
+  const old=players.get(id);if(old&&old.t>=o.t)return;
+  const p={id,name:String(o.name).slice(0,18),n:+o.n,t:+o.t,lt:+o.lt||0,bt:+o.bt||0,c:+o.c||0,v:int(o.v,0,1e6)?o.v:0,th:int(o.th,0,3)?o.th:0,marks:(Array.isArray(o.marks)?o.marks:[]).filter(i=>Number.isInteger(i)&&i>=0&&i<36)};
+  players.set(id,p);if(!round.on)spread();
+  if(me&&old&&p.n===round.n&&!banned(id)&&!banned(me.id)&&!ended()){if(p.bt&&p.bt!==old.bt)toast(p.name+" canta BINGO!",1);else if(p.lt&&!old.lt)toast(p.name+" ha fet línia!")}
+  if(me){draw();review()}}
+const net=()=>{const on=clients.some(c=>c.connected);$("net").className=on?"on":"";$("net").textContent=on?"En directe":"Sense connexió"};
+async function connect(){
+  try{await new Promise((ok,no)=>{const s=document.createElement("script");s.src=LIB;s.onload=ok;s.onerror=no;document.head.append(s)})}catch{return net()}
+  for(const url of BROKERS){const c=mqtt.connect(url,{clientId:"b"+Math.random().toString(36).slice(2,14),reconnectPeriod:2500,connectTimeout:8000,keepalive:30});clients.push(c);
+    c.on("connect",()=>{net();c.subscribe(ROOM+"/#",{qos:1});setTimeout(()=>{if(round.raw)send("round",round.raw,c);sendMe(c);sendChat(c)},1500)});
+    c.on("message",(t,b)=>onMsg(t,b,c));c.on("close",net);c.on("error",()=>{})}
+  setTimeout(net,9000);
+  setInterval(()=>{sendMe();sendChat()},45000);
+}
+let hid=0;document.addEventListener("visibilitychange",()=>{if(document.visibilityState!=="visible"){hid=Date.now();return}const long=Date.now()-hid>8000;clients.forEach(c=>{if(!c.connected)c.reconnect();else if(long)c.end(true,{},()=>c.reconnect())});awake()});
+let lock;const awake=async()=>{try{if(me)lock=await navigator.wakeLock.request("screen")}catch{}};
+
+// --- accions ---
+$("jform").onsubmit=e=>{e.preventDefault();const name=$("name").value.trim();if(!name)return;
+  const id=Array.from(crypto.getRandomValues(new Uint8Array(8)),b=>b.toString(16).padStart(2,"0")).join("");
+  const use=[0,0,0,0];rivals().forEach(p=>use[p.th]++);const low=Math.min(...use),free=[0,1,2,3].filter(i=>use[i]===low); // el disseny menys repetit
+  Room.write("bm-name",name);Room.remember({id:ROOM,link:LINK.link,title:round.title,admin:!!admin,t:Date.now()});
+  me={id,name,n:round.n,marks:[],lt:0,bt:0,v:0,c:Date.now(),th:free[Math.floor(Math.random()*free.length)],t:now()};settle(rivals());
+  save();draw();scrollTo(0,0);awake();
+  sendMe()};
+$("card").onclick=e=>{const b=e.target.closest("[data-i]");if(!b)return;if(!round.on)return toast("Encara no ha començat");if(ended())return toast("La partida s'ha acabat");if(place(me.id)>=0)return toast("Ja tens el bingo acceptat");if(banned(me.id))return;const i=+b.dataset.i,was=status(me);
+  me.marks=was.m.has(i)?me.marks.filter(x=>x!==i):[...me.marks,i];const st=status(me);
+  me.lt=st.line?me.lt||Date.now():0;me.bt=st.bingo?me.bt||Date.now():0;me.t=now();save();draw();sendMe();navigator.vibrate?.(15);
+  if(st.bingo&&!was.bingo){toast("BINGO!",1);setTimeout(review,900)}else if(st.line&&!was.line)toast("Has fet línia!")};
+$("list").onclick=e=>{const b=e.target.closest("[data-id]");if(b)show(b.dataset.id)};
+$("dview").onclose=()=>{viewing=null;setTimeout(review,400)};
+$("brev").onclick=()=>{const p=pending()[0];if(p)show(p.id)};
+const judge=ok=>{const p=viewing===me.id?me:players.get(viewing);if(!p||claim(p)!=="wait")return;const id=p.id,name=p.name,bt=p.bt;
+  publish(()=>place(id)>=0?null:ok?{wins:[...round.wins,[id,name]]}:{rej:{...round.rej,[id]:bt}}).then(()=>$("dview").close())};
+$("vok").onclick=()=>judge(true);$("vno").onclick=()=>judge(false);
+$("vban").onclick=()=>{const id=viewing;publish(()=>({ban:banned(id)?round.ban.filter(x=>x!==id):[...round.ban,id]})).then(()=>$("dview").close())};
+$("bsongs").onclick=$("vsongs").onclick=()=>{$("sfind").value="";drawSongs();$("dsongs").showModal();$("slist").scrollTop=0;$("sfind").blur()};
+$("sfind").oninput=drawSongs;
+$("slist").onclick=e=>{const b=e.target.closest("[data-s]");if(!b||!admin)return;const i=+b.dataset.s,h=heard();
+  played={n:round.n,s:h.includes(i)?h.filter(x=>x!==i):[...h,i]};store.set("played",played);navigator.vibrate?.(15);
+  if($("sfind").value){$("sfind").value="";drawSongs();$("slist").querySelector(`[data-s="${i}"]`).scrollIntoView({block:"center"})}else drawSongs();drawList();autoJudge()};
+$("dsongs").onclose=()=>setTimeout(review,400);
+$("bchat").onclick=()=>publish(()=>({chat:!round.chat}));
+$("btalk").onclick=()=>{$("dchat").showModal();sizeChat();drawChat();$("msgs").scrollTop=1e6;$("ctext").blur()};
+$("dchat").onclose=()=>drawChat();
+window.visualViewport?.addEventListener("resize",()=>{sizeChat();$("msgs").scrollTop=1e6});window.visualViewport?.addEventListener("scroll",sizeChat);
+let att=null,busy=false;
+const dropAtt=()=>{if(att)URL.revokeObjectURL(att.url);att=null;$("att").hidden=true;$("attbox").replaceChildren()};
+const loadEl=(el,ev,url)=>new Promise((ok,no)=>{const t=setTimeout(no,15000);el[ev]=()=>{clearTimeout(t);ok(el)};el.onerror=()=>{clearTimeout(t);no()};el.src=url});
+async function attach(file){if(!file||busy)return;dropAtt();const url=URL.createObjectURL(file),vid=file.type.startsWith("video");
+  try{if(!vid&&!file.type.startsWith("image"))throw 0;const el=document.createElement(vid?"video":"img");if(vid){el.playsInline=true;el.muted=true;el.preload="auto"}
+    await loadEl(el,vid?"onloadeddata":"onload",url);const w=el.videoWidth||el.naturalWidth,h=el.videoHeight||el.naturalHeight;if(!w||!h)throw 0;
+    const raw=!vid&&/gif|webp/.test(file.type);if(raw&&file.size>MAXF){URL.revokeObjectURL(url);return toast("Aquest GIF pesa massa. El màxim és 3 MB")}
+    att={file,url,el,vid,raw,w,h};$("attbox").replaceChildren(el);$("attinfo").textContent=vid&&el.duration>20?"S'enviaran els primers 20 segons.":vid?"Vídeo a punt.":raw?"GIF a punt.":"Foto a punt.";$("att").hidden=false;$("msgs").scrollTop=1e6}
+  catch{URL.revokeObjectURL(url);toast("Aquest mòbil no pot llegir el fitxer")}}
+const canvas=(a,max)=>{const k=Math.min(1,max/Math.max(a.w,a.h)),c=document.createElement("canvas");c.width=Math.max(2,Math.round(a.w*k/2)*2);c.height=Math.max(2,Math.round(a.h*k/2)*2);return c};
+async function packPhoto(a){for(const [max,q]of[[1280,.8],[1000,.7],[800,.6]]){const c=canvas(a,max),x=c.getContext("2d");x.fillStyle="#fff";x.fillRect(0,0,c.width,c.height);x.drawImage(a.el,0,0,c.width,c.height);
+    const b=await new Promise(r=>c.toBlob(r,"image/jpeg",q));if(b&&(b.size<350000||max===800))return{b,m:"image/jpeg",w:c.width,h:c.height}}throw 0}
+// Torna a gravar el vídeo més petit al mateix mòbil (dura el que dura el vídeo)
+async function packVideo(a,ac){const type=a.file.type.split(";")[0];if(a.file.size<=MAXF&&/mp4|webm/.test(type)&&!(a.el.duration>20))return{b:a.file,m:type,w:a.w,h:a.h};
+  const mt=["video/mp4;codecs=avc1.42E01E,mp4a.40.2","video/mp4","video/webm;codecs=vp8,opus","video/webm"].find(t=>self.MediaRecorder?.isTypeSupported(t));if(!mt)throw 0;
+  const v=a.el,c=canvas(a,480),x=c.getContext("2d");x.drawImage(v,0,0,c.width,c.height);const st=c.captureStream(24);
+  if(ac)try{const d=ac.createMediaStreamDestination();ac.createMediaElementSource(v).connect(d);d.stream.getAudioTracks().forEach(t=>st.addTrack(t));v.muted=false}catch{}
+  const rec=new MediaRecorder(st,{mimeType:mt,videoBitsPerSecond:700000,audioBitsPerSecond:64000}),out=[];rec.ondataavailable=e=>e.data.size&&out.push(e.data);
+  const end=Math.min(20,v.duration||20);v.currentTime=0;try{await v.play()}catch{v.muted=true;await v.play()}
+  rec.start(500);const t0=Date.now();
+  await new Promise(ok=>{const f=()=>{x.drawImage(v,0,0,c.width,c.height);$("attinfo").textContent=`Preparant el vídeo… ${Math.min(99,Math.round(v.currentTime/end*100))}%`;if(v.ended||v.currentTime>=end||Date.now()-t0>end*1000+15000){clearInterval(h);ok()}};const h=setInterval(f,40)});
+  v.pause();await new Promise(ok=>{rec.onstop=ok;rec.stop()});const b=new Blob(out);if(!b.size||b.size>MAXF)throw 0;return{b,m:mt.split(";")[0],w:c.width,h:c.height}}
+$("battach").onclick=()=>{if(!busy)$("cfile").click()};
+$("cfile").onchange=()=>{const f=$("cfile").files[0];attach(f);$("cfile").value=""};
+$("attx").onclick=()=>{if(!busy)dropAtt()};
+$("ctext").addEventListener("paste",e=>{const f=[...e.clipboardData?.files||[]].find(f=>/^(image|video)/.test(f.type));if(f){e.preventDefault();attach(f)}});
+$("cform").onsubmit=async e=>{e.preventDefault();const x=$("ctext").value.trim();if(!x&&!att||busy||!round.chat||banned(me.id)||Date.now()-sent<500)return;sent=Date.now();let f;
+  if(att){busy=true;$("csend").disabled=true;let ac;try{if(att.vid){try{ac=new (self.AudioContext||self.webkitAudioContext)();ac.resume()}catch{}}else $("attinfo").textContent="Preparant…";
+      const p=att.vid?await packVideo(att,ac):att.raw?{b:att.file,m:att.file.type,w:att.w,h:att.h}:await packPhoto(att),u=new Uint8Array(await p.b.arrayBuffer());f=okFile({i:await hash(u),m:p.m,s:u.length,w:Math.min(p.w,9999),h:Math.min(p.h,9999)});if(!f)throw 0;keep(f.i,u)}
+    catch{toast("No s'ha pogut preparar el fitxer. Prova'n un de més curt o petit");return}finally{busy=false;$("csend").disabled=false;ac?.close();dropAtt()}
+    if(!round.chat||banned(me.id))return}
+  const l=talk();mine=[...mine,{t:Math.max(Date.now(),(l[l.length-1]?.t||0)+1),x:x.slice(0,200),f}].slice(-20);store.set("chat",mine);$("ctext").value="";drawChat();sendChat()};
+$("dpic").onclick=()=>$("dpic").close();
+// Oblida els fitxers de missatges que ja no hi són
+setTimeout(async()=>{const use=new Set([...mine,...[...talks.values()].flatMap(c=>c.msgs)].map(m=>m.f?.i));for(const k of await dbDo("readonly",o=>o.getAllKeys())||[])if(!use.has(k)&&!files.has(k))dbDo("readwrite",o=>o.delete(k))},60000);
+$("vdel").onclick=()=>{const id=viewing;players.delete(id);talks.delete(id);send("p/"+id,null);send("c/"+id,null);$("dview").close();drawList()};
+$("bmix").onclick=()=>{if(round.on||!round.mix)return;me.v++;settle(rivals());me.c=Date.now();me.t=now();save();draw();sendMe()};
+$("bgo").onclick=()=>publish({on:true});
+let cfg;const drawCfg=()=>{cfg.gaps=Math.min(cfg.gaps,cfg.cols-1);const lim={rows:[2,6],cols:[2,6],gaps:[0,cfg.cols-1]},fits=(k,d)=>{const x={...cfg,[k]:cfg[k]+d};return x.rows*(x.cols-x.gaps)<=SONGS.length}; // no hi pot haver més caselles que cançons
+  for(const k in lim){$("v"+k).textContent=cfg[k];document.querySelectorAll(`[data-k=${k}]`).forEach(b=>b.disabled=(+b.dataset.d<0?cfg[k]<=lim[k][0]:cfg[k]>=lim[k][1])||(k==="gaps")===(+b.dataset.d<0)&&!fits(k,+b.dataset.d))}
+  const p=cfg.cols-cfg.gaps;$("cfgsum").textContent=`${p} ${p===1?"cançó":"cançons"} per fila, ${p*cfg.rows} en total.`;
+  $("cfgpic").style.setProperty("--n",cfg.cols);$("cfgpic").innerHTML=Array.from({length:cfg.rows*cfg.cols},(_,i)=>{const f=Math.floor(i/cfg.cols),c=i%cfg.cols;return`<i${(c+f*2+f)%cfg.cols<cfg.gaps?' class="g"':""}></i>`}).join("")};
+$("bnew").onclick=()=>{cfg={rows:round.rows,cols:round.cols,gaps:round.gaps};$("cmix").checked=round.mix;$("cstop").checked=round.stop;$("clist").checked=opts.list;$("cauto").checked=opts.auto;$("lauto").hidden=!opts.list;$("cfgwarn").hidden=!round.on;drawCfg();$("dnew").showModal()};
+$("dnew").onclick=e=>{const b=e.target.closest("[data-k]");if(b){cfg[b.dataset.k]+=+b.dataset.d;drawCfg()}};
+$("clist").onchange=()=>$("lauto").hidden=!$("clist").checked;
+$("dgo").onclick=async()=>{opts={list:$("clist").checked,auto:$("clist").checked&&$("cauto").checked};store.set("opts",opts);await publish({...cfg,mix:$("cmix").checked,stop:$("cstop").checked,on:false,wins:[],rej:{},n:round.n+1});$("dnew").close();scrollTo(0,0)};
+$("blook").onclick=()=>{$("looks").innerHTML=THEMES.map((n,i)=>`<button class="look t${i}" data-th="${i}" aria-pressed="${me.th===i}"><span class="grid" style="--n:3">${[0,1,2,1,2,0].map(x=>x===1?'<i class="gap"></i>':`<i class="cell${x===2?" m":""}"></i>`).join("")}</span>${n}</button>`).join("");$("dlook").showModal()};
+$("looks").onclick=e=>{const b=e.target.closest("[data-th]");if(!b)return;me.th=+b.dataset.th;me.t=now();save();draw();sendMe();$("dlook").close()};
+const copy=async t=>{try{await navigator.clipboard.writeText(t);toast("Enllaç copiat")}catch{prompt("Copia l'enllaç:",t)}};
+$("badm").onclick=()=>$("dadm").showModal();
+$("acopy").onclick=()=>copy(Room.base()+"#"+LINK.link+"."+admin);
+$("bhome").onclick=()=>{location.href=Room.base()};
+$("bname").onclick=()=>{$("name2").value=me.name;$("dname").showModal()};
+$("nform").onsubmit=e=>{e.preventDefault();const v=$("name2").value.trim();if(!v)return;me.name=v;me.t=now();save();draw();sendMe();$("dname").close()};
+$("blink").onclick=$("binv").onclick=async()=>{const url=Room.base()+"#"+LINK.link;
+  if(navigator.share&&matchMedia("(pointer:coarse)").matches)try{return await navigator.share({title:round.title,text:`Juga al bingo musical «${round.title}»:`,url})}catch(e){if(e.name==="AbortError")return}
+  copy(url)};
+$("binst").onclick=()=>$("dinst").showModal();
+document.addEventListener("click",e=>{if("x" in e.target.dataset)e.target.closest("dialog").close()});
+$("name").value=Room.read("bm-name")||"";
+if(me&&me.n!==round.n)me=Object.assign(me,{n:round.n,marks:[],lt:0,bt:0,v:0,c:Date.now()});
+draw();awake();connect();
+})();
+</script></body></html>
